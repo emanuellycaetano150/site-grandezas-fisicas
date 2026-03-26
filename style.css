@@ -1,0 +1,50 @@
+body{
+    background: linear-gradient(to left, rgb(28, 28, 163), rgb(57, 120, 192), rgb(28, 28, 163));
+    text-align: center;
+    color: white;
+    border-radius: 16px;
+}
+
+.img img{ 
+    border-radius: 20px;
+    width: 340px;
+    margin: 25px;
+}
+nav a{ 
+    margin-right: 8px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+a:hover{
+   transition: ease;
+  transition-duration: 1.0s;
+   background-color: rgb(48, 48, 117);
+   padding: 0px 8px;
+   border-radius: 4px;
+}
+a:active{
+    transition: ease;
+  transition-duration: 1.0s;
+   background-color: rgb(48, 48, 117);
+   padding: 0px 8px;
+   border-radius: 4px;
+}
+
+/* video{
+    width: 80px;
+    height: 20px;
+} */
+
+.video video{
+    width: 340px;
+    height: 340px;
+    border-radius: 20px;
+}
+
+.video-termopar video{
+    width: 340px;
+    height: 340px;
+    border-radius: 20px;
+}
